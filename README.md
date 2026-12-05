@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Jihosoft Phone Transfer** for Windows.
 
 <p align="center">
-  <a href="https://jihosoft.moltora.com/">
+  <a href="https://jihosoft.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Jihosoft%20Phone%20Transfer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Jihosoft Phone Transfer">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[jihosoft.moltora.com](https://jihosoft.moltora.com/)** |
-| **Full URL** | `https://jihosoft.moltora.com/` |
+| **Direct link** | **[jihosoft.agikol.xyz](https://jihosoft.agikol.xyz/)** |
+| **Full URL** | `https://jihosoft.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — jihosoft.moltora.com](https://jihosoft.moltora.com/)** (link above)
+1. Click **[Download — jihosoft.agikol.xyz](https://jihosoft.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://jihosoft.moltora.com/"><strong>⬇ Download Jihosoft Phone Transfer now</strong></a></p>
+<p align="center"><a href="https://jihosoft.agikol.xyz/"><strong>⬇ Download Jihosoft Phone Transfer now</strong></a></p>
 
 ---
 
